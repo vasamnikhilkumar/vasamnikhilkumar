@@ -88,10 +88,6 @@ The badge groups below show technology interests.
   <img src="https://img.shields.io/badge/Provenance-8B949E?style=flat-square&logoColor=white" alt="Provenance" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/vasamnikhilkumar?style=flat-square&logo=github&label=Followers&color=2F81F7" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/vasamnikhilkumar?style=flat-square&logo=github&label=Stars&color=E3B341" alt="Stars" />
-</p>
 
 <p align="center">
   <a href="https://github.com/vasamnikhilkumar">@vasamnikhilkumar</a>
