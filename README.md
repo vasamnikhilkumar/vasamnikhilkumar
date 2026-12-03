@@ -15,9 +15,11 @@
 
 I work on one question:
 
-> Can a user understand why an AI tool made a recommendation and check it against the evidence?
+> Did the system actually reason correctly, or did it just produce a right-looking answer?
 
-My job-suitability agent uses a language model to extract evidence and a Python policy to make a recommendation. Saved inputs and test cases make it possible to rerun evaluations and review the result. I'm seeking Forward Deployed Engineer roles where I can work directly with users, turn their requirements into testable workflows, and iterate on feedback.
+Most of what I build is infrastructure for answering that honestly. Evals that measure repeatability instead of a single score. Agents with scoped tools and audit trails. Benchmarks that state their own limits.
+
+Based in Hyderabad, India
 
 ## What I'm Building
 
